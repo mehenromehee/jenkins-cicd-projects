@@ -2,11 +2,11 @@ pipeline {
   agent any
 
   environment {
-    PROJECT_DIR = "project-4-multibranch-pipeline"
-    IMAGE_NAME = "venkatesan004/project-4-multibranch-pipeline"
+    PROJECT_DIR = "project-3-cicd-docker-deploy"
+    IMAGE_NAME = "mehenro/backend-app"
     IMAGE_TAG = "${BUILD_NUMBER}"
-    CONTAINER_NAME = "project-4-multibranch-pipeline"
-    EMAIL_TO = "venkatesangunaraj@gmail.com"
+    CONTAINER_NAME = "backend-app"
+    EMAIL_TO = "mehenromehee@gmail.com"
     DOCKER_CREDENTIALS = "dockerhub-credentials"
   }
 
