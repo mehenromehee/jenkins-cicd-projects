@@ -2,7 +2,7 @@ pipeline {
   agent any
 
   environment {
-    PROJECT_DIR = "project-3-cicd-docker-deploy"
+    PROJECT_DIR = "project-4-multibranch-pipeline"
     IMAGE_NAME = "mehenro/backend-app"
     IMAGE_TAG = "${BUILD_NUMBER}"
     CONTAINER_NAME = "backend-app"
